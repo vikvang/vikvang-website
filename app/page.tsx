@@ -1,65 +1,122 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+      {/* Hero */}
+      <section className="mb-20 animate-in-delay-1">
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
+          Vik Vang
+        </h1>
+        <p className="mt-4 text-lg text-muted leading-relaxed">
+          Building things at the intersection of software, design, and whatever
+          feels right.
+        </p>
+      </section>
+
+      {/* About */}
+      <section className="mb-20 animate-in-delay-2">
+        <h2 className="mb-6 text-sm font-medium uppercase tracking-widest text-muted">
+          About
+        </h2>
+        <ul className="space-y-4 text-[15px] leading-relaxed">
+          <li className="flex gap-3">
+            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-foreground" />
+            <span>
+              Currently building{" "}
+              <a href="#" className="underline font-medium">
+                something new
+              </a>
+              . Previously shipped products across mobile and web.
+            </span>
+          </li>
+          <li className="flex gap-3">
+            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-foreground" />
+            <span>
+              I like creating things — software, ideas, experiences. Startups
+              are interesting because they make creation scalable.
+            </span>
+          </li>
+          <li className="flex gap-3">
+            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-foreground" />
+            <span>
+              I believe in learning by doing. Most of what I know came from
+              building, breaking, and rebuilding.
+            </span>
+          </li>
+          <li className="flex gap-3">
+            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-foreground" />
+            <span>
+              Based in [your city]. Always open to meeting interesting people.
+            </span>
+          </li>
+        </ul>
+      </section>
+
+      {/* Interests */}
+      <section className="mb-20 animate-in-delay-3">
+        <h2 className="mb-6 text-sm font-medium uppercase tracking-widest text-muted">
+          Interests
+        </h2>
+        <div className="space-y-6">
+          <div>
+            <h3 className="font-medium">Software & product</h3>
+            <p className="mt-1 text-[15px] text-muted leading-relaxed">
+              Full-stack development, iOS, AI/ML, developer tools. I care about
+              craft and the details that make products feel alive.
+            </p>
+          </div>
+          <div>
+            <h3 className="font-medium">Design & aesthetics</h3>
+            <p className="mt-1 text-[15px] text-muted leading-relaxed">
+              The world needs more beautiful things. Good design is invisible;
+              great design is unforgettable.
+            </p>
+          </div>
+          <div>
+            <h3 className="font-medium">Health & performance</h3>
+            <p className="mt-1 text-[15px] text-muted leading-relaxed">
+              Fitness, nutrition, sleep optimization. The body is the
+              foundation for everything else.
+            </p>
+          </div>
+          <div>
+            <h3 className="font-medium">And more</h3>
+            <p className="mt-1 text-[15px] text-muted leading-relaxed">
+              Music, architecture, great books, exploring new cities, cooking,
+              and whatever rabbit hole I fall into next.
+            </p>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+
+      {/* North Star */}
+      <section className="mb-20 animate-in-delay-4">
+        <h2 className="mb-6 text-sm font-medium uppercase tracking-widest text-muted">
+          North Star
+        </h2>
+        <p className="text-xl font-medium italic leading-relaxed">
+          Build things that matter, stay curious, and leave things better than
+          you found them.
+        </p>
+      </section>
+
+      {/* Dreams */}
+      <section className="mb-20 animate-in-delay-4">
+        <h2 className="mb-6 text-sm font-medium uppercase tracking-widest text-muted">
+          Dreams
+        </h2>
+        <ol className="list-decimal list-inside space-y-3 text-[15px] leading-relaxed">
+          <li>Build a product used by millions</li>
+          <li>Start a company that solves a real problem</li>
+          <li>Write something that helps someone see the world differently</li>
+          <li>Create a space — physical or digital — where people come alive</li>
+          <li>Never stop learning</li>
+        </ol>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-border pt-8 text-sm text-muted">
+        <p>&copy; {new Date().getFullYear()} Vik Vang</p>
+      </footer>
+    </main>
   );
 }
